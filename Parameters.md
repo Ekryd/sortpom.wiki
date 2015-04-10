@@ -27,3 +27,6 @@
 | **Parameter**  | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
 |`<verifyFail>`| `Sort` | Can be either [Sort, Stop or Warn](VerifyFail) |`-Dsort.verifyFail="Stop"` <br><br> `<verifyFail>Stop</verifyFail>` |
+
+### Ignoring Sections ###
+Sections in the pom.xml can be excluded from the sorting process. See [IgnoringSections](IgnoringSections)
