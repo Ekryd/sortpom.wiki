@@ -67,4 +67,14 @@ The plugin comes with many parameters and this is how I would configure the plug
 </build>
 ...
 ```
+What will it do?
+
+  * Keep your pom-file sorted every time you compile with maven
+  * Use a predefined sort order which I prefer myself (parent, basic info and properties on top; dependencies and plugins in the middle; other info and profiles last)
+  * Use unix-like line endings in the pom-file
+  * Use the explicit encoding UTF-8
+  * Sort the pom properties
+  * Keep blank lines (but not indent them)
+  * Sort dependencies by scope (to gather test dependencies together)
+  
 A more detailed description of the [parameters](Parameters.md).
