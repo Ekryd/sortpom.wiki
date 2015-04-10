@@ -2,6 +2,8 @@
 
 ## For both the Sort and Verify goal ##
 
+(These wiki pages are narrow, scroll to the right for an example)
+
 | **Parameter** | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
 |`<pomFile>`| `pom.xml` | Location of the pomfile |`-Dsort.pomFile="myPom.xml"` <br><br> `<pomFile>myPom.xml</pomFile>` |
