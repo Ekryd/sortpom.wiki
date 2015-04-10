@@ -1,6 +1,6 @@
-# Parameters #
+## Parameters ##
 
-## For both the Sort and Verify goal ##
+### For both the Sort and Verify goal ###
 
 (These wiki pages are narrow, so scroll to the right for an example)
 
@@ -28,5 +28,10 @@
 |:------------------------|:-----------------------------|:------------------|:----------------|
 |`<verifyFail>`| `Sort` | Can be either [Sort, Stop or Warn](VerifyFail) |`-Dsort.verifyFail="Stop"` <br><br> `<verifyFail>Stop</verifyFail>` |
 
-### Ignoring Sections ###
-Sections in the pom.xml can be excluded from the sorting process. See [IgnoringSections](IgnoringSections)
+## Ignoring Sections ##
+The pom.xml can be enhanced so that sections of the pom can be excluded from the sorting process.
+See [IgnoringSections](IgnoringSections)
+
+## Comments ##
+Comments in the pom.xml are also sorted. They are bound to follow the following xml element.
+[Comments](Comments)
