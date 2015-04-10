@@ -6,7 +6,7 @@
 
 | **Parameter** | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
-|`<pomFile>`| `pom.xml` | Location of the pomfile |`-Dsort.pomFile="myPom.xml"` <br><br> `<pomFile>myPom.xml</pomFile>` |
+|`<pomFile>`| `pom.xml` | Location of the pomfile. Sidenote: [Sorting other XML](SortingOtherXml) |`-Dsort.pomFile="myPom.xml"` <br><br> `<pomFile>myPom.xml</pomFile>` |
 |`<encoding>`| `UTF-8` | Encoding for the files |`-Dsort.encoding="ASCII"` <br><br> `<encoding>ASCII</encoding>` |
 |`<predefinedSortOrder>`|  [default\_1\_0\_0](https://raw.githubusercontent.com/Ekryd/sortpom/master/sorter/src/main/resources/default_1_0_0.xml) | Select from [a number of predefined sort profiles](PredefinedSortOrderProfiles) if you cannot be bothered to use a sortOrderFile and the default sort order does not match. |`-Dsort.predefinedSortOrder="custom_1"` <br><br> `<predefinedSortOrder>custom_1</predefinedSortOrder>` |
 |`<sortOrderFile>`| none | Custom sort order file read from either executing path, classpath or as URL. [File example](https://raw.githubusercontent.com/Ekryd/sortpom/master/sorter/src/main/resources/custom_1.xml) |`-Dsort.sortOrderFile=<br>"src/main/resources/customSortOrder.xml"` <br><br> `<sortOrderFile>src/main/resources/customSortOrder.xml<br></sortOrderFile> or <sortOrderFile>https://sortpom.googlecode.com/git/custom_1.xml<br></sortOrderFile>` |
