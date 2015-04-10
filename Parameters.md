@@ -2,7 +2,7 @@
 
 ## For both the Sort and Verify goal ##
 
-(These wiki pages are narrow, scroll to the right for an example)
+(These wiki pages are narrow, so scroll to the right for an example)
 
 | **Parameter** | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
