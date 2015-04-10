@@ -3,7 +3,7 @@
 The dependencies in a pom file can be sorted alphabetically and the parameter sortDependencies decides how it should do that.
 
 Example:
-> sortDependencies=groupId,artifactId will sort the dependencies first by groupId and then by artifactId (if the groupId is the same).
+`sortDependencies=groupId,artifactId` will sort the dependencies first by groupId and then by artifactId (if the groupId is the same).
 
 The argument list is the same as the child elements of the dependency element. The list is separated by ; : or , and it is not recommended to contain space.
 
