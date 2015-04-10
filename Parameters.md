@@ -26,4 +26,4 @@
 
 | **Parameter**  | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
-|`<verifyFail>`| `Sort` | Can be either [Sort, Stop or Warn](verifyFail.md) |`-Dsort.verifyFail="Stop"` <br><br> `<verifyFail>Stop</verifyFail>` |
+|`<verifyFail>`| `Sort` | Can be either [Sort, Stop or Warn](verifyFail) |`-Dsort.verifyFail="Stop"` <br><br> `<verifyFail>Stop</verifyFail>` |
