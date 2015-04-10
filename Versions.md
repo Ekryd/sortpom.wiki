@@ -1,4 +1,4 @@
-| **Date** | **Version** | **Change** |
+| **Release Date** | **Version** | **Change** |
 |:---------|:----|:-----------------------|
 |2009-09-03|0.1.1| First working version. |
 |2009-09-12|0.2.0| All custom parameters implemented. |
