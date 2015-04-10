@@ -77,4 +77,4 @@ What will it do?
   * Keep blank lines (but not indent them)
   * Sort dependencies by scope (to gather test dependencies together)
   
-A more detailed description of the [parameters](Parameters.md).
+A more detailed description of the [parameters](Parameters).
