@@ -29,7 +29,7 @@ For a example how the plugin can be configured to run every time you build your 
 The plugin will not change how your Maven project is compiled  ([Exception](Parameters-that-can-affect-your-build))
 
 ## News ##
-See [Source Home](https://github.com/Ekryd/sortpom)
+See [Source Home](https://github.com/Ekryd/sortpom#news)
 
 ## Versions ##
 [Versions](Versions)
