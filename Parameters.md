@@ -23,7 +23,13 @@
 |`<indentBlankLines>`| `false` | Should blank lines (if preserved) have indentation. |`-Dsort.indentBlankLines=true` <br><br> `<indentBlankLines>true</indentBlankLines>` |
 |`<skip>`| `false` | Set this to 'true' to bypass sorting of the pom.xml completely. |`-Dsort.skip=true` <br><br> `<skip>true</skip>` |
 
-### For the Verify goal ###
+### For the Sort goal only ###
+
+| **Parameter**  | **Default value** | **Description** | **Example**
+|:------------------------|:-----------------------------|:------------------|:----------------|
+|`<ignoreLineSeparators>`| `true` | Should newline type be ignored when determining if the pom-file is sorted or not |`-Dsort.ignoreLineSeparators=false` <br><br> `<ignoreLineSeparators>false</ignoreLineSeparators>` |
+
+### For the Verify goal only ###
 
 | **Parameter**  | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
