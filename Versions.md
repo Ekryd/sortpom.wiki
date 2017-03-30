@@ -21,4 +21,6 @@
 |2013-10-13|2.2.1| Corrected strange line separators when using xml:space="preserve" |
 |2013-10-13|2.3.0| Ignore sections in pom.xml where SortPom should not sort elements |
 |2015-04-06|2.4.0| Changed artifactId and groupId to indicate move to GitHub |
-|2015-11-21|2.5.0| Updated the plugin to Java 8. Earlier versions of the JDK will no longer work |
+|2017-03-18|2.6.0| Added parameter ignoreLineSeparators to force sorting if only line breaks differ. |
+|2017-03-29|2.7.0| Added parameter violationFilename to write to a separate violation file when verifying. |
+
