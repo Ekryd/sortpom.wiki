@@ -34,7 +34,7 @@
 | **Parameter**  | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
 |`<verifyFail>`| `Sort` | Can be either [Sort, Stop or Warn](VerifyFail) |`-Dsort.verifyFail="Stop"` <br><br> `<verifyFail>Stop</verifyFail>` |
-|`<violationFilename>`| `none` | Enter a filename to save a report if the verification failed. It is the responsibility of the build job to remove any previous violation file as the plugin will clear it. |`-Dsort.violationFilename="target/sortpom_reports/violation.xml"` <br><br> `<violationFilename>target/sortpom_reports/violation.xml</violationFilename>` |
+|`<violationFilename>`| `none` | Enter a filename, e.g. target/sortpom_reports/violation.xml to save a report if the verification failed. It is the responsibility of the build job to remove any previous violation file as the plugin will not clear it (just overwrite it if a new is generated). |`-Dsort.violationFilename="target/sortpom_reports/violation.xml"` <br><br> `<violationFilename>target/sortpom_reports/violation.xml</violationFilename>` |
 
 ## Ignoring Sections ##
 The pom.xml can be enhanced so that sections of the pom can be excluded from the sorting process.
