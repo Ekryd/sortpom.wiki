@@ -9,7 +9,7 @@ Maven users can add this plugin with the following addition to their pom.xml fil
     <plugin>
       <groupId>com.github.ekryd.sortpom</groupId>
       <artifactId>sortpom-maven-plugin</artifactId>
-      <version>2.4.0</version>
+      <version>2.8.0</version>
       <executions>
         <execution>
           <goals>
@@ -41,7 +41,7 @@ The plugin comes with many parameters and this is how I would configure the plug
       <plugin>
         <groupId>com.github.ekryd.sortpom</groupId>
         <artifactId>sortpom-maven-plugin</artifactId>
-        <version>2.4.0</version>
+        <version>2.8.0</version>
         <configuration>
           <predefinedSortOrder>custom_1</predefinedSortOrder>
           <lineSeparator>\n</lineSeparator>
