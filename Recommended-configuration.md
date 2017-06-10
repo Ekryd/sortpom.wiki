@@ -26,7 +26,7 @@ Maven users can add this plugin with the following addition to their pom.xml fil
 
 ## Advanced configuration ##
 
-The plugin comes with many parameters and this is how I would configure the plugin in a new project. It still sort the pom-file each time your project is compiled.
+The plugin comes with many parameters and this is how I would configure the plugin in a new project. It will still sort the pom-file each time your project is compiled.
 ```
 ...
   <properties>
