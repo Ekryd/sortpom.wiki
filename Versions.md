@@ -23,4 +23,4 @@
 |2015-04-06|2.4.0| Changed artifactId and groupId to indicate move to GitHub |
 |2017-03-18|2.6.0| Added parameter ignoreLineSeparators to force sorting if only line breaks differ. |
 |2017-03-29|2.7.0| Added parameter violationFilename to write to a separate violation file when verifying. |
-
+|2017-04-02|2.8.0| Added parameter sortModules to sort modules alphabetically. |
