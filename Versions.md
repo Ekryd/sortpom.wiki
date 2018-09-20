@@ -24,3 +24,4 @@
 |2017-03-18|2.6.0| Added parameter ignoreLineSeparators to force sorting if only line breaks differ. |
 |2017-03-29|2.7.0| Added parameter violationFilename to write to a separate violation file when verifying. |
 |2017-04-02|2.8.0| Added parameter sortModules to sort modules alphabetically. |
+|2018-09-20|2.9.0| Updated the default order to match Maven xsd. The parent element will get artifactId and groupId switched |
