@@ -25,3 +25,4 @@
 |2017-03-29|2.7.0| Added parameter violationFilename to write to a separate violation file when verifying. |
 |2017-04-02|2.8.0| Added parameter sortModules to sort modules alphabetically. |
 |2018-09-20|2.9.0| Updated the default order to match Maven xsd. The parent element will get artifactId and groupId switched |
+|2018-10-10|2.10.0| Added M2E lifecycle metadata so that Eclipse users will not get 'Plugin execution not covered by lifecycle configuration' error anymore. |
