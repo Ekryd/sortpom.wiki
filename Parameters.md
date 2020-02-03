@@ -20,6 +20,7 @@
 |`<ignoreLineSeparators>`| `true` | Ignore or not line separators when comparing original POM with sorted one. If `false` and both POMs are the same, except their line separators, POM will be rewritten with the specified `<lineSeparator>` line separators. Otherwise, it will be left as it |`-Dsort.ignoreLineSeparators="false"` <br><br> `<ignoreLineSeparators>false</ignoreLineSeparators>` |
 |`<expandEmptyElements>`| `true` | Should empty xml elements be expanded.`<configuration></configuration>`or`<configuration/>` |`-Dsort.expandEmptyElements=false` <br><br> `<expandEmptyElements>false</expandEmptyElements>` |
 |`<keepBlankLines>`| `false` | Should blank lines in the pom-file be perserved. A maximum of one line is preserved between each tag. |`-Dsort.keepBlankLines=true` <br><br> `<keepBlankLines>true</keepBlankLines>` |
+|`<keepTimestamp>`| `false` | Whether to keep the file timestamps of old POM file when creating new POM file. |`-Dsort.keepTimestamp=true` <br><br> `<keepTimestamp>true</keepTimestamp>` |
 |`<nrOfIndentSpace>`| `2` | Number of space characters to use as indentation. A value of -1 indicates that a tab character should be used instead |`-Dsort.nrOfIndentSpace=4` <br><br> `<nrOfIndentSpace>4</nrOfIndentSpace>` |
 |`<indentBlankLines>`| `false` | Should blank lines (if preserved) have indentation. |`-Dsort.indentBlankLines=true` <br><br> `<indentBlankLines>true</indentBlankLines>` |
 |`<skip>`| `false` | Set this to 'true' to bypass sorting of the pom.xml completely. |`-Dsort.skip=true` <br><br> `<skip>true</skip>` |
