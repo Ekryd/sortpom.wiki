@@ -12,4 +12,3 @@ Anyway, it you decide to sort other xml files then feel free to experiment with 
  <pomFile>myFile.xml</pomFile>
  <sortOrderFile>sortSchemaOrder.xml</sortOrderFile>
 ```
-Let me know if you have tried the plugin with some other xml and how it worked out. Just add an Issue
