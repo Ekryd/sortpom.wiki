@@ -48,6 +48,6 @@ What will it do?
   * The dependencies must be sorted by scope (to gather test dependencies together)
   * This makes sure that the developers must sort the pom file before the check in any changes.
 
-This configuration is combined with an ordinary [configuration](https://github.com/Ekryd/sortpom/wiki/Recommended-configuration#advanced-configuration) of Sortpom that will sort the pom file during the build phase.
+This configuration is combined with an ordinary [configuration](https://github.com/Ekryd/sortpom/wiki/Recommended-configuration#advanced-configuration) of SortPom that will sort the pom file during the build phase.
   
 The plugin can also be configured in the pluginManagement section and have one plugin entry (with sort) in the build section and one plugin entry (with verify) in the profiles section.
