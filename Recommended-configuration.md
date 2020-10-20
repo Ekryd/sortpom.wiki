@@ -77,7 +77,7 @@ What will it do?
   * Keep blank lines (but not indent them)
   * Sort dependencies by scope (to gather test dependencies together)
   
-A more detailed description of the [parameters](Parameters).
+A more detailed description of the [parameters](Parameters). SortPom can also be [configured for Build Servers](https://github.com/Ekryd/sortpom/wiki/SortPom-and-Build-Servers#configuration-with-build-servers).
 
 ## Command-line ##
 If you want to run the SortPom plugin from commandline, it will be more convenient if you add a Plugin group to your general Maven Settings. To do this, open up  ~/.m2/settings.xml and add the following plugin group:
