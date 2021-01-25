@@ -38,7 +38,7 @@ See [SortPom used on build server](SortPom-and-Build-Servers)
 | **Parameter**  | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
 |`<verifyFail>`| `Sort` | Can be either [Sort, Stop or Warn](VerifyFail) |`-Dsort.verifyFail="Stop"` <br><br> `<verifyFail>Stop</verifyFail>` |
-|`<verifyFailOn>`| `XmlElements` | Can be either [XmlElements or Strict](VerifyFailOn) |`-Dsort.verifyFailOn="Strict"` <br><br> `<verifyFailOn>Strict</verifyFailOn>` |
+|`<verifyFailOn>`| `XmlElements` | What kind of differences should trigger verify failure. Can be either [XmlElements or Strict](VerifyFailOn). Can be combined with ignoreLineSeparators |`-Dsort.verifyFailOn="Strict"` <br><br> `<verifyFailOn>Strict</verifyFailOn>` |
 |`<violationFilename>`| `none` | Enter a [filename](ViolationFile), e.g. target/sortpom_reports/violation.xml to save a report if the verification failed. It is the responsibility of the build job to remove any previous violation file as the plugin will not clear it (just overwrite it if a new is generated). |`-Dsort.violationFilename="target/sortpom_reports/violation.xml"` <br><br> `<violationFilename>target/sortpom_reports/violation.xml</violationFilename>` |
 
 ## Ignoring Sections ##
