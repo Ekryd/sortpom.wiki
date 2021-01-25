@@ -42,7 +42,7 @@ The plugin is most likely configured in a profile that is activated by the Build
 What will it do?
 
   * The pom file will be checked during build startup (validate phase) and the plugin will stop the build if the pom file is not sorted. 
-  * Only the order of the xml elements will be checked
+  * Only the order of the xml elements will be checked, can be [configured](VerifyFailOn)
   * Use a predefined sort order which I prefer myself (parent, basic info and properties on top; dependencies and plugins in the middle; other info and profiles last)
   * Use the explicit encoding UTF-8
   * The pom properties must be sorted
