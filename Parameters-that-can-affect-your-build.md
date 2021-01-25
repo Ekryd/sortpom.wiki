@@ -22,14 +22,3 @@ The compiling order of the modules ([from Maven documentation](http://maven.apac
 5. The order declared in the <modules> element (if no other rule applies)
 
 This means that if you reorder the module section alphabetically, the compile order can be changed. If you then have an implicit dependency between modules, e.g. using the assembly plugin, the build result can be affected.
-
-## The parameter _sortModules_ can affect compilation ##
-
-The compiling order of the modules ([from Maven documentation](http://maven.apache.org/guides/mini/guide-multiple-modules.html)) are based on:
-1. Project dependency on another module in the build
-2. Plugin declaration where the plugin is another modules in the build
-3. Plugin dependency on another module in the build
-4. Build extension declaration on another module in the build
-5. The order declared in the <modules> element (if no other rule applies)
-
-This means that if you reorder the module section alphabetically, the compile order can be changed. If you then have an implicit dependency between modules, e.g. using the assembly plugin, the build result can be affected.
