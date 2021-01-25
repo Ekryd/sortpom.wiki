@@ -33,6 +33,8 @@ None special.
 
 ### For the Verify goal only ###
 
+See [SortPom used on build server](SortPom-and-Build-Servers)
+
 | **Parameter**  | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
 |`<verifyFail>`| `Sort` | Can be either [Sort, Stop or Warn](VerifyFail) |`-Dsort.verifyFail="Stop"` <br><br> `<verifyFail>Stop</verifyFail>` |
