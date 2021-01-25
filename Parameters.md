@@ -18,7 +18,7 @@
 |`<createBackupFile>`| `true` | Should a backup copy be created before sorting the pom |`-Dsort.createBackupFile=false` <br><br> `<createBackupFile>false</createBackupFile>` |
 |`<backupFileExtension>`| `.bak` | Name of the file extension for the backup file |`-Dsort.backupFileExtension=".old"` <br><br> `<backupFileExtension>.old</backupFileExtension>` |
 |`<lineSeparator>`| [line.separator](http://java.sun.com/j2se/1.5.0/docs/api/java/lang/System.html#getProperties%28%29) | Line separator for sorted pom. Can be either \n, \r or \r\n |`-Dsort.lineSeparator="\n"` <br><br> `<lineSeparator>\n</lineSeparator>` |
-|`<ignoreLineSeparators>`| `true` | Ignore or not line separators when comparing original POM with sorted one. If `false` and both POMs are the same, except their line separators, POM will be rewritten with the specified `<lineSeparator>` line separators. Otherwise, it will be left as it |`-Dsort.ignoreLineSeparators="false"` <br><br> `<ignoreLineSeparators>false</ignoreLineSeparators>` |
+|`<ignoreLineSeparators>`| `true` | Ignore line separators when comparing current POM with sorted one. If parameter is `false` then comparison will take the line separators into consideration. |`-Dsort.ignoreLineSeparators="false"` <br><br> `<ignoreLineSeparators>false</ignoreLineSeparators>` |
 |`<expandEmptyElements>`| `true` | Should empty xml elements be expanded.`<configuration></configuration>` or `<configuration />` |`-Dsort.expandEmptyElements=false` <br><br> `<expandEmptyElements>false</expandEmptyElements>` |
 |`<spaceBeforeCloseEmptyElement>`| `true` | Should non-expanded empty xml elements contain space or not.<br>`<configuration />` or `<configuration/>` |`-Dsort.spaceBeforeCloseEmptyElement=false` <br><br> `<spaceBeforeCloseEmptyElement>false</spaceBeforeCloseEmptyElement>` |
 |`<keepBlankLines>`| `false` | Should blank lines in the pom-file be perserved. A maximum of one line is preserved between each tag. |`-Dsort.keepBlankLines=true` <br><br> `<keepBlankLines>true</keepBlankLines>` |
@@ -29,15 +29,14 @@
 
 ### For the Sort goal only ###
 
-| **Parameter**  | **Default value** | **Description** | **Example**
-|:------------------------|:-----------------------------|:------------------|:----------------|
-|`<ignoreLineSeparators>`| `true` | Should newline type be ignored when determining if the pom-file is sorted or not |`-Dsort.ignoreLineSeparators=false` <br><br> `<ignoreLineSeparators>false</ignoreLineSeparators>` |
+None special.
 
 ### For the Verify goal only ###
 
 | **Parameter**  | **Default value** | **Description** | **Example**
 |:------------------------|:-----------------------------|:------------------|:----------------|
 |`<verifyFail>`| `Sort` | Can be either [Sort, Stop or Warn](VerifyFail) |`-Dsort.verifyFail="Stop"` <br><br> `<verifyFail>Stop</verifyFail>` |
+|`<verifyFailOn>`| `xmlElements` | Can be either [XmlElements or Strict](VerifyFailOn) |`-Dsort.verifyFailOn="Strict"` <br><br> `<verifyFailOn>Strict</verifyFailOn>` |
 |`<violationFilename>`| `none` | Enter a [filename](ViolationFile), e.g. target/sortpom_reports/violation.xml to save a report if the verification failed. It is the responsibility of the build job to remove any previous violation file as the plugin will not clear it (just overwrite it if a new is generated). |`-Dsort.violationFilename="target/sortpom_reports/violation.xml"` <br><br> `<violationFilename>target/sortpom_reports/violation.xml</violationFilename>` |
 
 ## Ignoring Sections ##
