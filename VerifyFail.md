@@ -6,7 +6,7 @@
 
 
 
-The verify goal ignores xml formatting when it determines if a pom.xml is sorted or not.
+The verify goal only checks the ordering of the xml elements when it determines if a pom.xml is sorted or not.
 The following parameters are not used when verifying pom.xml:
   * createBackupFile
   * backupFileExtension
