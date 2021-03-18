@@ -28,4 +28,5 @@
 |2018-10-10|2.10.0| Added M2E lifecycle metadata so that Eclipse users will not get 'Plugin execution not covered by lifecycle configuration' error anymore. |
 |2020-02-03|2.11.0| Added parameter keepTimestamp to retain the file creation time for a sorted pom file. |
 |2020-07-02|2.12.0| Added parameter spaceBeforeCloseEmptyElement to control the space before self-closing xml tags. |
-|2021-01-16|2.13.1| Added parameter sortExecutions and  verifyFailOn. |
+|2021-01-16|2.13.1| Added parameter sortExecutions and verifyFailOn. |
+|2021-03-18|2.14.0| Added parameter indentSchemaLocation to break apart project declaration at the top of the pom |
