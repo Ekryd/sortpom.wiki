@@ -25,7 +25,7 @@
 |`<keepTimestamp>`| `false` | Whether to keep the file timestamps of old POM file when creating new POM file. |`-Dsort.keepTimestamp=true` <br><br> `<keepTimestamp>true</keepTimestamp>` |
 |`<nrOfIndentSpace>`| `2` | Number of space characters to use as indentation. A value of -1 indicates that a tab character should be used instead |`-Dsort.nrOfIndentSpace=4` <br><br> `<nrOfIndentSpace>4</nrOfIndentSpace>` |
 |`<indentBlankLines>`| `false` | Should blank lines (if preserved) have indentation. |`-Dsort.indentBlankLines=true` <br><br> `<indentBlankLines>true</indentBlankLines>` |
-|`<indentSchemaLocation>`| `false` | Places the xsi:schemaLocation attribute of the project xml tag on its own line. |`-Dsort.indentSchemaLocation=true` <br><br> `< indentSchemaLocation >true</indentSchemaLocation >` |
+|`<indentSchemaLocation>`| `false` | Places the xsi:schemaLocation attribute of the project xml tag on its own line to shorten that line |`-Dsort.indentSchemaLocation=true` <br><br> `< indentSchemaLocation >true</indentSchemaLocation >` |
 |`<skip>`| `false` | Set this to 'true' to bypass sorting of the pom.xml completely. |`-Dsort.skip=true` <br><br> `<skip>true</skip>` |
 
 ### For the Sort goal only ###
