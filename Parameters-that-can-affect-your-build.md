@@ -1,6 +1,6 @@
-# The three parameters that can affect your build #
+# The parameters that can affect your build #
 
-All three parameters are turned off by default. So only turn them on if you know what you are doing.
+All these parameters are turned off by default. So only turn them on if you know what you are doing.
 
 ## The parameter _sortDependencies_ can affect compilation ##
 
