@@ -54,5 +54,7 @@ Earlier versions of the plugin had a boolean argument:
 
 > false means empty list.
 
+This is not allowed at all since SortPom version 3.0.0.
+
 ## The parameter sortDependencies can affect compilation ##
 Please use this option with caution. Maven reads dependencies according to the order in the pom-file when compiling. Rearranging the order may affect the compilation output.
