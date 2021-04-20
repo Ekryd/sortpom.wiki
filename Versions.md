@@ -30,4 +30,6 @@
 |2020-07-02|2.12.0| Added parameter spaceBeforeCloseEmptyElement to control the space before self-closing xml tags. |
 |2021-01-16|2.13.1| Added parameter sortExecutions and verifyFailOn. |
 |2021-03-18|2.14.0| Added parameter indentSchemaLocation to break apart project declaration at the top of the pom |
-|2021-04-06|2.15.0| Added parameter sortDependencyExclusions to sort dependency exclusions by groupId and/or artifactId
+|2021-04-06|2.15.0| Added parameter sortDependencyExclusions to sort dependency exclusions by groupId and/or artifactId|
+|2021-04-20|3.0.0| THIS IS A BREAKING CHANGE! The predefined sort order is now according to the recommended pom order (as decided in 2008). Blank lines in the POM are now kept by default. If dependencies are sorted by SCOPE, then imported bom-files will be sorted towards the top.|
+
