@@ -9,7 +9,7 @@ The argument list is the same as the child elements of the dependency element. T
 
 ## Child element: Scope ##
 
-If scope is specified in the list, then scope is not sorted alphabetically. It has the following sort order: COMPILE (or empty), PROVIDED, SYSTEM, RUNTIME, IMPORT and TEST
+If scope is specified in the list, then scope is not sorted alphabetically. It has the following sort order: IMPORT, COMPILE (or empty), PROVIDED, SYSTEM, RUNTIME and TEST. The default sorting was changed to set IMPORT first in SortPom version 3.0.0.
 
 ## Dependency Management problem ##
 
