@@ -33,4 +33,8 @@
 |2021-04-06|2.15.0| Added parameter sortDependencyExclusions to sort dependency exclusions by groupId and/or artifactId|
 |2021-04-20|3.0.0| THIS IS A BREAKING CHANGE! The predefined sort order is now according to the recommended pom order (as decided in 2008). Blank lines in the POM are now kept by default. If dependencies are sorted by SCOPE, then imported bom-files will be sorted towards the top.|
 |2021-12-30|3.0.1| Fixed bug where ignoreLineSeparators was not respected during the 'verify' goal.|
+|2022-05-22|3.1.0| Dropped support for Java 8. Updated underlying xml framework due to vulnerabilities. Updated other libraries and plugins.|
+|2022-05-24|3.1.2| Fixed two bugs: Whitespace removed from multiple lines of text within XML tags|
+|2022-05-29|3.1.3| Fix formatting if text and other content is placed together in a xml tag|
+|2022-07-??|3.2.0| Added parameter sortDependencyManagement where dependency management can be sorted independently of dependencies |
 
