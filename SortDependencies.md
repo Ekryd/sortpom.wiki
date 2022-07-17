@@ -7,6 +7,8 @@ Example:
 
 The argument list is the same as the child elements of the dependency element. The list is separated by ; : or , and it is not recommended to contain space.
 
+The value `none` can be used to omit sorting altogether. This is useful if normal dependencies are sorted by parameter `sortDependencies` and dependency management shouldn't be sorted at all by setting `<sortDependencyManagement>none</sortDependencyManagement>`.
+
 ## Child element: Scope ##
 
 If scope is specified in the list, then scope is not sorted alphabetically. It has the following sort order: IMPORT, COMPILE (or empty), PROVIDED, SYSTEM, RUNTIME and TEST. The default sorting was changed to set IMPORT first in SortPom version 3.0.0.
@@ -45,7 +47,7 @@ Dependency management has been used to specify scope for the most common depende
 
 If the plugin has the parameter sortDependencies=scope then the junit dependency will be sorted before hamcrest because it is treated as having no scope (default: compile scope). The plugin does not know that the scope is provided by dependency management.
 
-The solution to this is either not to sort by scope or to omit scope in dependency management.
+The recommended solution to this is to omit scope in dependency management.
 
 ## Version 2.0.0 and earlier ##
 
