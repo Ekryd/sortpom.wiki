@@ -5,7 +5,7 @@ The dependencies in a pom file can be sorted alphabetically and the parameter so
 Example:
 `sortDependencies=groupId,artifactId` will sort the dependencies first by groupId and then by artifactId (if the groupId is the same).
 
-The argument list is the same as the child elements of the dependency element, i.e. `groupId`, `scope`, and `artifactId` (yes, you can use `version`, `classifier` and others as well). The list is separated by ; : or , and it is not recommended to contain space.
+The argument list is the same as the child element names of the dependency element, i.e. `groupId`, `scope`, and `artifactId` (yes, you can use `version`, `classifier` and others as well). The list is separated by ; : or , and it is not recommended to contain space.
 
 The value `none` can be used to omit sorting altogether. This is useful if normal dependencies are sorted by parameter `sortDependencies` and dependency management shouldn't be sorted at all by setting `<sortDependencyManagement>none</sortDependencyManagement>`.
 
