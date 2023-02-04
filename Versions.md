@@ -37,4 +37,4 @@
 |2022-05-24|3.1.2| Fixed two bugs: Whitespace removed from multiple lines of text within XML tags|
 |2022-05-29|3.1.3| Fix formatting if text and other content is placed together in a xml tag|
 |2022-07-17|3.2.0| Added parameter sortDependencyManagement where dependency management can be sorted independently of dependencies |
-
+|2023-01-29|3.2.1| Dependency updates. No new functionality |
