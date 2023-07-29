@@ -38,3 +38,4 @@
 |2022-05-29|3.1.3| Fix formatting if text and other content is placed together in a xml tag|
 |2022-07-17|3.2.0| Added parameter sortDependencyManagement where dependency management can be sorted independently of dependencies |
 |2023-01-29|3.2.1| Dependency updates. No new functionality |
+|2023-07-24|3.3.0| Added parameter for quiet output from the plugin |
