@@ -28,6 +28,7 @@
 |`<nrOfIndentSpace>`| `2` | Number of space characters to use as indentation. A value of -1 indicates that a tab character should be used instead |`-Dsort.nrOfIndentSpace=4` <br><br> `<nrOfIndentSpace>4</nrOfIndentSpace>` |
 |`<indentBlankLines>`| `false` | Should blank lines (if preserved) have indentation. |`-Dsort.indentBlankLines=true` <br><br> `<indentBlankLines>true</indentBlankLines>` |
 |`<indentSchemaLocation>`| `false` | Places the xsi:schemaLocation attribute of the project xml tag on its own line. Reduces the problem where the project xml tag is over 200 characters. |`-Dsort.indentSchemaLocation=true` <br><br> `< indentSchemaLocation >true</indentSchemaLocation >` |
+|`<quiet>`| `false` | Set this to 'true' to disable plugin info output. |`-Dsort.quiet=true` <br><br> `<quiet>true</quiet>` |
 |`<skip>`| `false` | Set this to 'true' to bypass sorting of the pom.xml completely. |`-Dsort.skip=true` <br><br> `<skip>true</skip>` |
 
 ### For the Sort goal only ###
