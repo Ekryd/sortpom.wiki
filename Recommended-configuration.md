@@ -2,59 +2,49 @@
 
 ## Simple Example ##
 Maven users can add this plugin with the following addition to their pom.xml file. This will make sure that you pom file is sorted every time you compile the project.
-```
-...
+```xml
 <build>
   <plugins>
     <plugin>
       <groupId>com.github.ekryd.sortpom</groupId>
       <artifactId>sortpom-maven-plugin</artifactId>
-      <version>3.0.0</version>
+      <version>3.3.0</version>
       <executions>
         <execution>
           <goals>
             <goal>sort</goal>
           </goals>
-          <phase>verify</phase>
         </execution>
       </executions>
     </plugin>
   </plugins>
 </build>
-...
 ```
 
 ## Advanced configuration ##
 
+**WARNING**: this will not save a backup file, but just reorder the existing pom file. (_But I'm sure you have committed your previous changes, right?_)
+
 The plugin comes with many parameters and this is how I would configure the plugin in a new project. It will still sort the pom-file each time your project is compiled.
-```
-...
-  <properties>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-
-    ...
-  </properties>
-
-...
+```xml
   <build>
     <plugins>
       <plugin>
         <groupId>com.github.ekryd.sortpom</groupId>
         <artifactId>sortpom-maven-plugin</artifactId>
-        <version>3.0.0</version>
+        <version>3.3.0</version>
         <configuration>
+          <createBackupFile>false</createBackupFile>
           <predefinedSortOrder>custom_1</predefinedSortOrder>
           <lineSeparator>\n</lineSeparator>
-          <encoding>${project.build.sourceEncoding}</encoding>
           <sortProperties>true</sortProperties>
-          <sortDependencies>scope</sortDependencies>
+          <sortDependencies>scope,groupId,artifactId</sortDependencies>
         </configuration>
         <executions>
           <execution>
             <goals>
               <goal>sort</goal>
             </goals>
-            <phase>verify</phase>
           </execution>
         </executions>
       </plugin>
@@ -64,17 +54,15 @@ The plugin comes with many parameters and this is how I would configure the plug
    
     ...
 </build>
-...
 ```
 What will it do?
 
   * Keep your pom-file sorted every time you compile with maven
+  * It will **NOT** create a backup file of the original pom file.
   * Use a predefined sort order which I prefer myself (parent, basic info and properties on top; dependencies and plugins in the middle; other info and profiles last)
   * Use unix-like line endings in the pom-file
-  * Use the explicit encoding UTF-8
-  * Sort the pom properties
-  * Keep blank lines (but not indent them)
-  * Sort dependencies by scope (to gather test dependencies together)
+  * Sort the pom properties section
+  * Sort dependencies by scope (to gather test dependencies together), by groupId (to keep dependencies form the save vendor together) and finally by artifactId (to ensure that the artifacts are always strictly ordered)
   
 A more detailed description of the [parameters](Parameters). SortPom can also be [configured for Build Servers](https://github.com/Ekryd/sortpom/wiki/SortPom-and-Build-Servers#configuration-with-build-servers).
 
