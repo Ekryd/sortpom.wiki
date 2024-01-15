@@ -23,9 +23,9 @@ Maven users can add this plugin with the following addition to their pom.xml fil
 
 ## Advanced configuration ##
 
-**WARNING**: this will not save a backup file, but just reorder the existing pom file. (_But I'm sure you have committed your previous changes, right?_)
+**WARNING**: This operation does not create a backup file; it simply reorders the existing pom file. (Make sure you have committed your previous changes before proceeding.)
 
-The plugin comes with many parameters and this is how I would configure the plugin in a new project. It will still sort the pom-file each time your project is compiled.
+The plugin offers a range of parameters, and here's how I would configure it in a new project:
 ```xml
   <build>
     <plugins>
@@ -49,20 +49,20 @@ The plugin comes with many parameters and this is how I would configure the plug
         </executions>
       </plugin>
 
-        ...
+      <!-- ... (Other plugins) -->
     </plugins>
    
-    ...
+    <!-- ... (Other build configurations) -->
 </build>
 ```
 What will it do?
 
-  * Keep your pom-file sorted every time you compile with maven
-  * It will **NOT** create a backup file of the original pom file.
-  * Use a predefined sort order which I prefer myself (parent, basic info and properties on top; dependencies and plugins in the middle; other info and profiles last)
-  * Use unix-like line endings in the pom-file
-  * Sort the pom properties section
-  * Sort dependencies by scope (to gather test dependencies together), by groupId (to keep dependencies form the save vendor together) and finally by artifactId (to ensure that the artifacts are always strictly ordered)
+  * **Maintains Pom File Order:** Your pom file is sorted automatically every time you compile with Maven.
+  * **No Backup File:** It does NOT create a backup file for the original pom file.
+  * **Predefined Sort Order:** Adopts a predefined sort order: grouping parent, basic info, and properties on top; dependencies and plugins in the middle; other info and profiles at the end.
+  * **Unix-like Line Endings:** Utilizes Unix-like line endings in the pom file.
+  * **Sorts Pom Properties Section.**
+  * **Dependencies Sorting:** Sorts dependencies first by scope (to group test dependencies), then by groupId (to keep dependencies from the same vendor together), and finally by artifactId (to ensure strict ordering of artifacts).
   
 A more detailed description of the [parameters](Parameters). SortPom can also be [configured for Build Servers](https://github.com/Ekryd/sortpom/wiki/SortPom-and-Build-Servers#configuration-with-build-servers).
 
