@@ -52,4 +52,4 @@ See [IgnoringSections](IgnoringSections)
 
 ## Comments ##
 Comments in the pom.xml are also sorted. They are bound to follow the following xml element.
-[Comments](Comments
+[Comments](Comments)
