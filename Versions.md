@@ -40,3 +40,4 @@
 |2023-01-29|3.2.1| Dependency updates. No new functionality |
 |2023-07-24|3.3.0| Added parameter for quiet output from the plugin |
 |2024-02-20|3.4.0| Added parameter for omitting newline at end of file |
+|2024-03-10|3.4.1| Solves a bug, where whitespace was removed even if xml:space="preserve" was used |
