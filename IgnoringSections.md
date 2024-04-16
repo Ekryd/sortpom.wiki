@@ -60,4 +60,4 @@ There is a special trick to getting a critical dependency to the top of dependen
   </dependencies>
 ```
 
-If the plugin uses sortDependencies configuration and one dependency is is wrapped inside with ignored sections, then that dependency will be sent to the top of the dependencies. Note that this behaviour is not permanently supported by the plugin and may change in the future.
+If the plugin uses sortDependencies configuration and one dependency is wrapped inside with ignored sections, then that dependency will be sent to the top of the dependencies. Note that this behaviour is not permanently supported by the plugin and may change in the future.
