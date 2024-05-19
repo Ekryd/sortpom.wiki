@@ -41,3 +41,4 @@
 |2023-07-24|3.3.0| Added parameter for quiet output from the plugin |
 |2024-02-20|3.4.0| Added parameter for omitting newline at end of file |
 |2024-03-10|3.4.1| Solves a bug, where whitespace was removed even if xml:space="preserve" was used |
+|2024-05-19|4.0.0| Indentation for attributes are now 2 * indent size, and the parameter `indentSchemaLocation` has been deprecated in favor of `indentAttribute`. |
